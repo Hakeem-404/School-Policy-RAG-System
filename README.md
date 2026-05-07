@@ -39,6 +39,8 @@ school_policy_rag/
 │   │   ├── grading_policy.pdf
 │   │   └── code_of_conduct.pdf
 │   └── vector_store/      # ChromaDB storage (auto-created)
+    └──  notebook/
+      └── SchoolPolicyRAG.ipynb  # Jypiter notebook version of the Main RAG implementation
 ```
 
 ## Usage
