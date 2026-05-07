@@ -378,7 +378,14 @@ def main():
         print("Warning: GROQ_API_KEY not found in environment variables")
         return
     
-    llm = ChatGroq(groq_api_key=groq_api_key, model_name="gemma2-9b-it", temperature=0.1, max_tokens=1024)
+    groq_model = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
+    print(f"Using Groq model: {groq_model}")
+    llm = ChatGroq(
+        groq_api_key=groq_api_key,
+        model_name=groq_model,
+        temperature=0.1,
+        max_tokens=1024,
+    )
     
     print("\n=== RAG Pipeline Ready ===")
     
