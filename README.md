@@ -1,4 +1,4 @@
-# School Policy RAG System
+# School-Policy-RAG-System
 
 A Retrieval-Augmented Generation (RAG) system for answering questions about school policy documents using PDF processing, semantic search, and language model generation.
 
